@@ -1,0 +1,17 @@
+{
+  "name": "framework-of-thinking",
+  "owner": {
+    "name": "gigih"
+  },
+  "metadata": {
+    "description": "Mental models and thinking framework skills for AI agents.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "delta-4-framework",
+      "source": "./skills/delta-4-framework",
+      "description": "Evaluate, diagnose, and redesign products or startup ideas using Kunal Shah's Delta 4 Framework."
+    }
+  ]
+}
