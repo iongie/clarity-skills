@@ -5,13 +5,18 @@
   },
   "metadata": {
     "description": "Mental models and thinking framework skills for AI agents.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "delta-4-framework",
       "source": "./skills/delta-4-framework",
       "description": "Evaluate, diagnose, and redesign products or startup ideas using Kunal Shah's Delta 4 Framework."
+    },
+    {
+      "name": "blue-ocean-strategy",
+      "source": "./skills/blue-ocean-strategy",
+      "description": "Apply W. Chan Kim and Renée Mauborgne's Blue Ocean Strategy and the ERRC Grid (Eliminate-Reduce-Raise-Create) to escape bloody Red Ocean competition."
     }
   ]
 }
