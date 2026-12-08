@@ -68,6 +68,12 @@ framework-of-thinking/
 └── README.md
 ```
 
+## References & Credits
+
+- **Delta 4 Theory:** Created by **Kunal Shah** (founder of CRED & Freecharge), introduced across his startup talks (such as TechSparks) and interviews including *The Knowledge Project* with Shane Parrish.
+- **Skill Specification:** Built on the [Agent Skills (`agentskills.io`)](https://agentskills.io) open standard.
+- **Repository Inspiration:** Inspired by [wondelai/skills](https://github.com/wondelai/skills).
+
 ## License
 
 MIT
