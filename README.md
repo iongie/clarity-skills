@@ -8,6 +8,7 @@ A collection of mental models and product-thinking frameworks packaged as reusab
 | :--- | :--- | :--- |
 | **delta-4-framework** | Evaluate, diagnose, and redesign products or startup ideas using Kunal Shah's Delta 4 Framework ($\Delta \ge 4$ efficiency leap, Irreversibility, Bragging Rights, and Wealth/Tolerance tests). | [`skills/delta-4-framework`](skills/delta-4-framework/SKILL.md) |
 | **blue-ocean-strategy** | Apply Blue Ocean Strategy and the ERRC Grid (Eliminate-Reduce-Raise-Create) to break out of bloody Red Ocean competition through Value Innovation. | [`skills/blue-ocean-strategy`](skills/blue-ocean-strategy/SKILL.md) |
+| **hooked-model** | Design and audit habit-forming product loops (`Trigger → Action → Variable Reward → Investment`) using Nir Eyal's Hooked Model for user retention. | [`skills/hooked-model`](skills/hooked-model/SKILL.md) |
 
 ---
 
@@ -65,11 +66,16 @@ framework-of-thinking/
 │   │   └── references/
 │   │       ├── case-studies.md
 │   │       └── errc-guide.md
-│   └── delta-4-framework/
+│   ├── delta-4-framework/
+│   │   ├── SKILL.md
+│   │   └── references/
+│   │       ├── case-studies.md
+│   │       └── scoring-rubric.md
+│   └── hooked-model/
 │       ├── SKILL.md
 │       └── references/
 │           ├── case-studies.md
-│           └── scoring-rubric.md
+│           └── loop-mechanics.md
 ├── LICENSE
 └── README.md
 ```
@@ -78,6 +84,7 @@ framework-of-thinking/
 
 - **Delta 4 Theory:** Created by **Kunal Shah** (founder of CRED & Freecharge), introduced across his startup talks (such as TechSparks) and interviews including *The Knowledge Project* with Shane Parrish.
 - **Blue Ocean Strategy & ERRC Grid:** Created by **W. Chan Kim** and **Renée Mauborgne** in *Blue Ocean Strategy* (Harvard Business Review Press, 2005; expanded edition 2015) and *Blue Ocean Shift* (2017) — [blueoceanstrategy.com](https://www.blueoceanstrategy.com/).
+- **Hooked Model:** Created by **Nir Eyal** in *Hooked: How to Build Habit-Forming Products* (Portfolio/Penguin, 2014) — [nirandfar.com](https://www.nirandfar.com/) — incorporating BJ Fogg's Behavior Model ($B = MAT$).
 - **Skill Specification:** Built on the [Agent Skills (`agentskills.io`)](https://agentskills.io) open standard.
 - **Repository Inspiration:** Inspired by [wondelai/skills](https://github.com/wondelai/skills).
 

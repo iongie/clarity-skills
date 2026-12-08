@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Mental models and thinking framework skills for AI agents.",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
@@ -17,6 +17,11 @@
       "name": "blue-ocean-strategy",
       "source": "./skills/blue-ocean-strategy",
       "description": "Apply W. Chan Kim and Renée Mauborgne's Blue Ocean Strategy and the ERRC Grid (Eliminate-Reduce-Raise-Create) to escape bloody Red Ocean competition."
+    },
+    {
+      "name": "hooked-model",
+      "source": "./skills/hooked-model",
+      "description": "Design and audit habit-forming product loops (Trigger -> Action -> Variable Reward -> Investment) using Nir Eyal's Hooked Model."
     }
   ]
 }
