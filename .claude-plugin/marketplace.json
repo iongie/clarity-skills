@@ -1,10 +1,10 @@
 {
-  "name": "framework-of-thinking",
+  "name": "skills",
   "owner": {
     "name": "gigih"
   },
   "metadata": {
-    "description": "Mental models, product strategy, and public speaking framework skills for AI agents.",
+    "description": "Reusable Agent Skills for AI coding and thinking agents — covering product strategy, mental models, public speaking, and more.",
     "version": "1.3.0"
   },
   "plugins": [

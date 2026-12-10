@@ -1,6 +1,6 @@
-# Framework of Thinking — Agent Skills
+# Agent Skills
 
-A curated collection of **thinking, strategy, and communication frameworks** packaged as reusable [Agent Skills](https://agentskills.io) (`SKILL.md`), compatible with **Antigravity**, **Claude Code**, **Cursor**, **Codex**, and other `SKILL.md`-compatible AI agents.
+A curated collection of reusable [Agent Skills](https://agentskills.io) (`SKILL.md`) — covering product strategy, thinking frameworks, public speaking, and more — compatible with **Antigravity**, **Claude Code**, **Cursor**, **Codex**, and other `SKILL.md`-compatible AI agents.
 
 ---
 
@@ -30,24 +30,24 @@ A curated collection of **thinking, strategy, and communication frameworks** pac
 
 Install all skills in this repository:
 ```bash
-npx skills add <username>/framework-of-thinking --global
+npx skills add <username>/skills --global
 ```
 
 Or install a specific skill (e.g., `delta-4-framework` or `prep-framework`):
 ```bash
-npx skills add <username>/framework-of-thinking --skill prep-framework --global
+npx skills add <username>/skills --skill prep-framework --global
 ```
 
 To install only for the current project (without `--global`):
 ```bash
-npx skills add <username>/framework-of-thinking --skill prep-framework
+npx skills add <username>/skills --skill prep-framework
 ```
 
 ### Option 2: Claude Code Plugin Marketplace
 
 ```text
-/plugin marketplace add <username>/framework-of-thinking
-/plugin install prep-framework@framework-of-thinking
+/plugin marketplace add <username>/skills
+/plugin install prep-framework@skills
 ```
 
 ### Option 3: Manual Installation
@@ -55,7 +55,7 @@ npx skills add <username>/framework-of-thinking --skill prep-framework
 Clone this repository and copy the desired skill folder into your agent's skills directory:
 
 ```bash
-git clone https://github.com/<username>/framework-of-thinking.git
+git clone https://github.com/<username>/skills.git
 ```
 
 - **Antigravity / Gemini:** copy `skills/<skill-name>` to `~/.gemini/config/skills/<skill-name>`
@@ -69,7 +69,7 @@ git clone https://github.com/<username>/framework-of-thinking.git
 All skill folders are kept flat under `skills/<skill-name>/` so `npx skills add` auto-discovers every skill cleanly, while categories (Product & Strategy, Public Speaking & Communication, etc.) are organized in this `README.md` and `.claude-plugin/marketplace.json`.
 
 ```text
-framework-of-thinking/
+skills/
 ├── .claude-plugin/
 │   └── marketplace.json
 ├── skills/
