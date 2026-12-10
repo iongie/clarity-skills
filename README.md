@@ -1,14 +1,24 @@
 # Framework of Thinking — Agent Skills
 
-A collection of mental models and product-thinking frameworks packaged as reusable [Agent Skills](https://agentskills.io) (`SKILL.md`), compatible with **Antigravity**, **Claude Code**, **Cursor**, **Codex**, and other `SKILL.md`-compatible AI agents.
+A curated collection of **thinking, strategy, and communication frameworks** packaged as reusable [Agent Skills](https://agentskills.io) (`SKILL.md`), compatible with **Antigravity**, **Claude Code**, **Cursor**, **Codex**, and other `SKILL.md`-compatible AI agents.
 
-## Available Skills
+---
+
+## Available Skills by Category
+
+### 1. Product & Strategy
 
 | Skill | Description | Path |
 | :--- | :--- | :--- |
 | **delta-4-framework** | Evaluate, diagnose, and redesign products or startup ideas using Kunal Shah's Delta 4 Framework ($\Delta \ge 4$ efficiency leap, Irreversibility, Bragging Rights, and Wealth/Tolerance tests). | [`skills/delta-4-framework`](skills/delta-4-framework/SKILL.md) |
 | **blue-ocean-strategy** | Apply Blue Ocean Strategy and the ERRC Grid (Eliminate-Reduce-Raise-Create) to break out of bloody Red Ocean competition through Value Innovation. | [`skills/blue-ocean-strategy`](skills/blue-ocean-strategy/SKILL.md) |
 | **hooked-model** | Design and audit habit-forming product loops (`Trigger → Action → Variable Reward → Investment`) using Nir Eyal's Hooked Model for user retention. | [`skills/hooked-model`](skills/hooked-model/SKILL.md) |
+
+### 2. Public Speaking & Communication
+
+| Skill | Description | Path |
+| :--- | :--- | :--- |
+| **prep-framework** | Structure clear, persuasive spoken or written answers using the PREP Framework (`Point → Reason → Example → Point`) for public speaking, impromptu Q&A, meetings, and pitches. | [`skills/prep-framework`](skills/prep-framework/SKILL.md) |
 
 ---
 
@@ -23,38 +33,40 @@ Install all skills in this repository:
 npx skills add <username>/framework-of-thinking --global
 ```
 
-Or install only `delta-4-framework`:
+Or install a specific skill (e.g., `delta-4-framework` or `prep-framework`):
 ```bash
-npx skills add <username>/framework-of-thinking --skill delta-4-framework --global
+npx skills add <username>/framework-of-thinking --skill prep-framework --global
 ```
 
 To install only for the current project (without `--global`):
 ```bash
-npx skills add <username>/framework-of-thinking --skill delta-4-framework
+npx skills add <username>/framework-of-thinking --skill prep-framework
 ```
 
 ### Option 2: Claude Code Plugin Marketplace
 
 ```text
 /plugin marketplace add <username>/framework-of-thinking
-/plugin install delta-4-framework@framework-of-thinking
+/plugin install prep-framework@framework-of-thinking
 ```
 
 ### Option 3: Manual Installation
 
-Clone this repository and copy the skill folder into your agent's skills directory:
+Clone this repository and copy the desired skill folder into your agent's skills directory:
 
 ```bash
 git clone https://github.com/<username>/framework-of-thinking.git
 ```
 
-- **Antigravity / Gemini:** copy `skills/delta-4-framework` to `~/.gemini/config/skills/delta-4-framework`
-- **Claude Code:** copy `skills/delta-4-framework` to `~/.claude/skills/delta-4-framework` (global) or `.claude/skills/delta-4-framework` (project)
-- **Cursor:** copy `skills/delta-4-framework` to `.cursor/skills/delta-4-framework`
+- **Antigravity / Gemini:** copy `skills/<skill-name>` to `~/.gemini/config/skills/<skill-name>`
+- **Claude Code:** copy `skills/<skill-name>` to `~/.claude/skills/<skill-name>` (global) or `.claude/skills/<skill-name>` (project)
+- **Cursor:** copy `skills/<skill-name>` to `.cursor/skills/<skill-name>`
 
 ---
 
 ## Repository Structure
+
+All skill folders are kept flat under `skills/<skill-name>/` so `npx skills add` auto-discovers every skill cleanly, while categories (Product & Strategy, Public Speaking & Communication, etc.) are organized in this `README.md` and `.claude-plugin/marketplace.json`.
 
 ```text
 framework-of-thinking/
@@ -71,20 +83,33 @@ framework-of-thinking/
 │   │   └── references/
 │   │       ├── case-studies.md
 │   │       └── scoring-rubric.md
-│   └── hooked-model/
+│   ├── hooked-model/
+│   │   ├── SKILL.md
+│   │   └── references/
+│   │       ├── case-studies.md
+│   │       └── loop-mechanics.md
+│   └── prep-framework/
 │       ├── SKILL.md
 │       └── references/
-│           ├── case-studies.md
-│           └── loop-mechanics.md
+│           ├── delivery-guide.md
+│           └── examples.md
 ├── LICENSE
 └── README.md
 ```
+
+## Adding New Frameworks
+
+To add a new thinking or communication framework (e.g., *Pyramid Principle*, *SCQA*, *Jobs-to-be-Done*, *First Principles*):
+1. Create `skills/<skill-name>/SKILL.md` (with `name` and `description` YAML frontmatter) and optional `references/`.
+2. Register the skill in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) with its `category`.
+3. Add it under the appropriate category table in this `README.md` (or create a new category section).
 
 ## References & Credits
 
 - **Delta 4 Theory:** Created by **Kunal Shah** (founder of CRED & Freecharge), introduced across his startup talks (such as TechSparks) and interviews including *The Knowledge Project* with Shane Parrish.
 - **Blue Ocean Strategy & ERRC Grid:** Created by **W. Chan Kim** and **Renée Mauborgne** in *Blue Ocean Strategy* (Harvard Business Review Press, 2005; expanded edition 2015) and *Blue Ocean Shift* (2017) — [blueoceanstrategy.com](https://www.blueoceanstrategy.com/).
 - **Hooked Model:** Created by **Nir Eyal** in *Hooked: How to Build Habit-Forming Products* (Portfolio/Penguin, 2014) — [nirandfar.com](https://www.nirandfar.com/) — incorporating BJ Fogg's Behavior Model ($B = MAT$).
+- **PREP Framework:** Widely used impromptu and executive communication structure (Point, Reason, Example, Point), taught across business communication coaching and organizations such as Toastmasters International.
 - **Skill Specification:** Built on the [Agent Skills (`agentskills.io`)](https://agentskills.io) open standard.
 - **Repository Inspiration:** Inspired by [wondelai/skills](https://github.com/wondelai/skills).
 
