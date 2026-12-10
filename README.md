@@ -6,19 +6,19 @@ A curated collection of reusable [Agent Skills](https://agentskills.io) (`SKILL.
 
 ## Available Skills by Category
 
-### 1. Product & Strategy
+### 1. Thinking
 
 | Skill | Description | Path |
 | :--- | :--- | :--- |
-| **delta-4-framework** | Evaluate, diagnose, and redesign products or startup ideas using Kunal Shah's Delta 4 Framework ($\Delta \ge 4$ efficiency leap, Irreversibility, Bragging Rights, and Wealth/Tolerance tests). | [`skills/delta-4-framework`](skills/delta-4-framework/SKILL.md) |
-| **blue-ocean-strategy** | Apply Blue Ocean Strategy and the ERRC Grid (Eliminate-Reduce-Raise-Create) to break out of bloody Red Ocean competition through Value Innovation. | [`skills/blue-ocean-strategy`](skills/blue-ocean-strategy/SKILL.md) |
-| **hooked-model** | Design and audit habit-forming product loops (`Trigger → Action → Variable Reward → Investment`) using Nir Eyal's Hooked Model for user retention. | [`skills/hooked-model`](skills/hooked-model/SKILL.md) |
+| **blue-ocean-strategy** | Apply Blue Ocean Strategy and the ERRC Grid (Eliminate-Reduce-Raise-Create) to break out of bloody Red Ocean competition through Value Innovation. | [`skills/thinking/blue-ocean-strategy`](skills/thinking/blue-ocean-strategy/SKILL.md) |
+| **delta-4-framework** | Evaluate, diagnose, and redesign products or startup ideas using Kunal Shah's Delta 4 Framework ($\Delta \ge 4$ efficiency leap, Irreversibility, Bragging Rights, and Wealth/Tolerance tests). | [`skills/thinking/delta-4-framework`](skills/thinking/delta-4-framework/SKILL.md) |
+| **hooked-model** | Design and audit habit-forming product loops (`Trigger → Action → Variable Reward → Investment`) using Nir Eyal's Hooked Model for user retention. | [`skills/thinking/hooked-model`](skills/thinking/hooked-model/SKILL.md) |
 
-### 2. Public Speaking & Communication
+### 2. Public Speaking
 
 | Skill | Description | Path |
 | :--- | :--- | :--- |
-| **prep-framework** | Structure clear, persuasive spoken or written answers using the PREP Framework (`Point → Reason → Example → Point`) for public speaking, impromptu Q&A, meetings, and pitches. | [`skills/prep-framework`](skills/prep-framework/SKILL.md) |
+| **prep-framework** | Structure clear, persuasive spoken or written answers using the PREP Framework (`Point → Reason → Example → Point`) for public speaking, impromptu Q&A, meetings, and pitches. | [`skills/public-speaking/prep-framework`](skills/public-speaking/prep-framework/SKILL.md) |
 
 ---
 
@@ -58,50 +58,52 @@ Clone this repository and copy the desired skill folder into your agent's skills
 git clone https://github.com/<username>/clarity-skills.git
 ```
 
-- **Antigravity / Gemini:** copy `skills/<skill-name>` to `~/.gemini/config/skills/<skill-name>`
-- **Claude Code:** copy `skills/<skill-name>` to `~/.claude/skills/<skill-name>` (global) or `.claude/skills/<skill-name>` (project)
-- **Cursor:** copy `skills/<skill-name>` to `.cursor/skills/<skill-name>`
+- **Antigravity / Gemini:** copy `skills/<category>/<skill-name>` to `~/.gemini/config/skills/<skill-name>`
+- **Claude Code:** copy `skills/<category>/<skill-name>` to `~/.claude/skills/<skill-name>` (global) or `.claude/skills/<skill-name>` (project)
+- **Cursor:** copy `skills/<category>/<skill-name>` to `.cursor/skills/<skill-name>`
 
 ---
 
 ## Repository Structure
 
-All skill folders are kept flat under `skills/<skill-name>/` so `npx skills add` auto-discovers every skill cleanly, while categories (Product & Strategy, Public Speaking & Communication, etc.) are organized in this `README.md` and `.claude-plugin/marketplace.json`.
+Skills are grouped by category under `skills/<category>/<skill-name>/` (`thinking/` and `public-speaking/`), and registered in `.claude-plugin/marketplace.json` and this `README.md`.
 
 ```text
 clarity-skills/
 ├── .claude-plugin/
 │   └── marketplace.json
 ├── skills/
-│   ├── blue-ocean-strategy/
-│   │   ├── SKILL.md
-│   │   └── references/
-│   │       ├── case-studies.md
-│   │       └── errc-guide.md
-│   ├── delta-4-framework/
-│   │   ├── SKILL.md
-│   │   └── references/
-│   │       ├── case-studies.md
-│   │       └── scoring-rubric.md
-│   ├── hooked-model/
-│   │   ├── SKILL.md
-│   │   └── references/
-│   │       ├── case-studies.md
-│   │       └── loop-mechanics.md
-│   └── prep-framework/
-│       ├── SKILL.md
-│       └── references/
-│           ├── delivery-guide.md
-│           └── examples.md
+│   ├── thinking/
+│   │   ├── blue-ocean-strategy/
+│   │   │   ├── SKILL.md
+│   │   │   └── references/
+│   │   │       ├── case-studies.md
+│   │   │       └── errc-guide.md
+│   │   ├── delta-4-framework/
+│   │   │   ├── SKILL.md
+│   │   │   └── references/
+│   │   │       ├── case-studies.md
+│   │   │       └── scoring-rubric.md
+│   │   └── hooked-model/
+│   │       ├── SKILL.md
+│   │       └── references/
+│   │           ├── case-studies.md
+│   │           └── loop-mechanics.md
+│   └── public-speaking/
+│       └── prep-framework/
+│           ├── SKILL.md
+│           └── references/
+│               ├── delivery-guide.md
+│               └── examples.md
 ├── LICENSE
 └── README.md
 ```
 
 ## Adding New Frameworks
 
-To add a new thinking or communication framework (e.g., *Pyramid Principle*, *SCQA*, *Jobs-to-be-Done*, *First Principles*):
-1. Create `skills/<skill-name>/SKILL.md` (with `name` and `description` YAML frontmatter) and optional `references/`.
-2. Register the skill in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) with its `category`.
+To add a new thinking or public speaking framework (e.g., *Pyramid Principle*, *SCQA*, *Jobs-to-be-Done*, *First Principles*):
+1. Create `skills/<category>/<skill-name>/SKILL.md` (with `name` and `description` YAML frontmatter) and optional `references/`.
+2. Register the skill in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) with its `category` and `source` path.
 3. Add it under the appropriate category table in this `README.md` (or create a new category section).
 
 ## References & Credits

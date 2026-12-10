@@ -10,26 +10,26 @@
   "plugins": [
     {
       "name": "delta-4-framework",
-      "category": "product-strategy",
-      "source": "./skills/delta-4-framework",
+      "category": "thinking",
+      "source": "./skills/thinking/delta-4-framework",
       "description": "Evaluate, diagnose, and redesign products or startup ideas using Kunal Shah's Delta 4 Framework."
     },
     {
       "name": "blue-ocean-strategy",
-      "category": "product-strategy",
-      "source": "./skills/blue-ocean-strategy",
+      "category": "thinking",
+      "source": "./skills/thinking/blue-ocean-strategy",
       "description": "Apply W. Chan Kim and Renée Mauborgne's Blue Ocean Strategy and the ERRC Grid (Eliminate-Reduce-Raise-Create) to escape bloody Red Ocean competition."
     },
     {
       "name": "hooked-model",
-      "category": "product-strategy",
-      "source": "./skills/hooked-model",
+      "category": "thinking",
+      "source": "./skills/thinking/hooked-model",
       "description": "Design and audit habit-forming product loops (Trigger -> Action -> Variable Reward -> Investment) using Nir Eyal's Hooked Model."
     },
     {
       "name": "prep-framework",
       "category": "public-speaking",
-      "source": "./skills/prep-framework",
+      "source": "./skills/public-speaking/prep-framework",
       "description": "Structure clear, persuasive spoken or written answers using the PREP Framework (Point -> Reason -> Example -> Point) for public speaking, Q&A, and pitches."
     }
   ]
