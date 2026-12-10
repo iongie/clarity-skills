@@ -1,10 +1,10 @@
 {
-  "name": "skills",
+  "name": "clarity-skills",
   "owner": {
     "name": "gigih"
   },
   "metadata": {
-    "description": "Reusable Agent Skills for AI coding and thinking agents — covering product strategy, mental models, public speaking, and more.",
+    "description": "Clarity Skills: reusable Agent Skills for clarity of thought and communication — covering product strategy, mental models, public speaking, and more.",
     "version": "1.3.0"
   },
   "plugins": [

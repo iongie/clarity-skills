@@ -1,6 +1,6 @@
-# Agent Skills
+# Clarity Skills
 
-A curated collection of reusable [Agent Skills](https://agentskills.io) (`SKILL.md`) — covering product strategy, thinking frameworks, public speaking, and more — compatible with **Antigravity**, **Claude Code**, **Cursor**, **Codex**, and other `SKILL.md`-compatible AI agents.
+A curated collection of reusable [Agent Skills](https://agentskills.io) (`SKILL.md`) for **clarity of thought and communication** — covering product strategy, thinking frameworks, public speaking, and more — compatible with **Antigravity**, **Claude Code**, **Cursor**, **Codex**, and other `SKILL.md`-compatible AI agents.
 
 ---
 
@@ -30,24 +30,24 @@ A curated collection of reusable [Agent Skills](https://agentskills.io) (`SKILL.
 
 Install all skills in this repository:
 ```bash
-npx skills add <username>/skills --global
+npx skills add <username>/clarity-skills --global
 ```
 
 Or install a specific skill (e.g., `delta-4-framework` or `prep-framework`):
 ```bash
-npx skills add <username>/skills --skill prep-framework --global
+npx skills add <username>/clarity-skills --skill prep-framework --global
 ```
 
 To install only for the current project (without `--global`):
 ```bash
-npx skills add <username>/skills --skill prep-framework
+npx skills add <username>/clarity-skills --skill prep-framework
 ```
 
 ### Option 2: Claude Code Plugin Marketplace
 
 ```text
-/plugin marketplace add <username>/skills
-/plugin install prep-framework@skills
+/plugin marketplace add <username>/clarity-skills
+/plugin install prep-framework@clarity-skills
 ```
 
 ### Option 3: Manual Installation
@@ -55,7 +55,7 @@ npx skills add <username>/skills --skill prep-framework
 Clone this repository and copy the desired skill folder into your agent's skills directory:
 
 ```bash
-git clone https://github.com/<username>/skills.git
+git clone https://github.com/<username>/clarity-skills.git
 ```
 
 - **Antigravity / Gemini:** copy `skills/<skill-name>` to `~/.gemini/config/skills/<skill-name>`
@@ -69,7 +69,7 @@ git clone https://github.com/<username>/skills.git
 All skill folders are kept flat under `skills/<skill-name>/` so `npx skills add` auto-discovers every skill cleanly, while categories (Product & Strategy, Public Speaking & Communication, etc.) are organized in this `README.md` and `.claude-plugin/marketplace.json`.
 
 ```text
-skills/
+clarity-skills/
 ├── .claude-plugin/
 │   └── marketplace.json
 ├── skills/
