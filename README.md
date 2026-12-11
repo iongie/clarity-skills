@@ -18,7 +18,9 @@ A curated collection of reusable [Agent Skills](https://agentskills.io) (`SKILL.
 
 | Skill | Description | Path |
 | :--- | :--- | :--- |
+| **past-present-future** | Structure compelling speeches, updates, storytelling, and vision pitches using the chronological `Past → Present → Future` arc with transition hooks and delivery cues. | [`skills/public-speaking/past-present-future`](skills/public-speaking/past-present-future/SKILL.md) |
 | **prep-framework** | Structure clear, persuasive spoken or written answers using the PREP Framework (`Point → Reason → Example → Point`) for public speaking, impromptu Q&A, meetings, and pitches. | [`skills/public-speaking/prep-framework`](skills/public-speaking/prep-framework/SKILL.md) |
+| **rule-of-three** | Structure memorable speeches, presentations, and soundbites into triads (3 macro pillars & micro tricolons) for maximum comprehension, rhythm, and recall. | [`skills/public-speaking/rule-of-three`](skills/public-speaking/rule-of-three/SKILL.md) |
 
 ---
 
@@ -90,7 +92,17 @@ clarity-skills/
 │   │           ├── case-studies.md
 │   │           └── loop-mechanics.md
 │   └── public-speaking/
-│       └── prep-framework/
+│       ├── past-present-future/
+│       │   ├── SKILL.md
+│       │   └── references/
+│       │       ├── delivery-guide.md
+│       │       └── examples.md
+│       ├── prep-framework/
+│       │   ├── SKILL.md
+│       │   └── references/
+│       │       ├── delivery-guide.md
+│       │       └── examples.md
+│       └── rule-of-three/
 │           ├── SKILL.md
 │           └── references/
 │               ├── delivery-guide.md
@@ -112,6 +124,8 @@ To add a new thinking or public speaking framework (e.g., *Pyramid Principle*, *
 - **Blue Ocean Strategy & ERRC Grid:** Created by **W. Chan Kim** and **Renée Mauborgne** in *Blue Ocean Strategy* (Harvard Business Review Press, 2005; expanded edition 2015) and *Blue Ocean Shift* (2017) — [blueoceanstrategy.com](https://www.blueoceanstrategy.com/).
 - **Hooked Model:** Created by **Nir Eyal** in *Hooked: How to Build Habit-Forming Products* (Portfolio/Penguin, 2014) — [nirandfar.com](https://www.nirandfar.com/) — incorporating BJ Fogg's Behavior Model ($B = MAT$).
 - **PREP Framework:** Widely used impromptu and executive communication structure (Point, Reason, Example, Point), taught across business communication coaching and organizations such as Toastmasters International.
+- **Past – Present – Future Framework:** Classic chronological storytelling and executive communication structure for speeches, introductions, and change narratives.
+- **Rule of Three:** Classic rhetorical principle (tricolon & triadic structure) used from Aristotle and Cicero to modern keynote speaking for rhythm, persuasion, and recall.
 - **Skill Specification:** Built on the [Agent Skills (`agentskills.io`)](https://agentskills.io) open standard.
 - **Repository Inspiration:** Inspired by [wondelai/skills](https://github.com/wondelai/skills).
 

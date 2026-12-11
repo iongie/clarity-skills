@@ -31,6 +31,18 @@
       "category": "public-speaking",
       "source": "./skills/public-speaking/prep-framework",
       "description": "Structure clear, persuasive spoken or written answers using the PREP Framework (Point -> Reason -> Example -> Point) for public speaking, Q&A, and pitches."
+    },
+    {
+      "name": "past-present-future",
+      "category": "public-speaking",
+      "source": "./skills/public-speaking/past-present-future",
+      "description": "Structure compelling speeches, updates, storytelling, and vision pitches using the Past-Present-Future (PPF) framework."
+    },
+    {
+      "name": "rule-of-three",
+      "category": "public-speaking",
+      "source": "./skills/public-speaking/rule-of-three",
+      "description": "Structure memorable speeches, presentations, and soundbites into triads using the Rule of Three."
     }
   ]
 }
