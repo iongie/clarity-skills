@@ -21,6 +21,7 @@ A curated collection of reusable [Agent Skills](https://agentskills.io) (`SKILL.
 | **past-present-future** | Structure compelling speeches, updates, storytelling, and vision pitches using the chronological `Past → Present → Future` arc with transition hooks and delivery cues. | [`skills/public-speaking/past-present-future`](skills/public-speaking/past-present-future/SKILL.md) |
 | **prep-framework** | Structure clear, persuasive spoken or written answers using the PREP Framework (`Point → Reason → Example → Point`) for public speaking, impromptu Q&A, meetings, and pitches. | [`skills/public-speaking/prep-framework`](skills/public-speaking/prep-framework/SKILL.md) |
 | **rule-of-three** | Structure memorable speeches, presentations, and soundbites into triads (3 macro pillars & micro tricolons) for maximum comprehension, rhythm, and recall. | [`skills/public-speaking/rule-of-three`](skills/public-speaking/rule-of-three/SKILL.md) |
+| **rule-of-three-reply** | Craft high-engagement, non-spammy replies to someone else's social posts using the Rule of Three — asks your goal first (e.g., soft-plugging a product, authority, networking). | [`skills/public-speaking/rule-of-three-reply`](skills/public-speaking/rule-of-three-reply/SKILL.md) |
 
 ---
 
@@ -102,11 +103,16 @@ clarity-skills/
 │       │   └── references/
 │       │       ├── delivery-guide.md
 │       │       └── examples.md
-│       └── rule-of-three/
+│       ├── rule-of-three/
+│       │   ├── SKILL.md
+│       │   └── references/
+│       │       ├── delivery-guide.md
+│       │       └── examples.md
+│       └── rule-of-three-reply/
 │           ├── SKILL.md
 │           └── references/
-│               ├── delivery-guide.md
-│               └── examples.md
+│               ├── examples.md
+│               └── reply-patterns.md
 ├── LICENSE
 └── README.md
 ```

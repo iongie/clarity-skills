@@ -43,6 +43,12 @@
       "category": "public-speaking",
       "source": "./skills/public-speaking/rule-of-three",
       "description": "Structure memorable speeches, presentations, and soundbites into triads using the Rule of Three."
+    },
+    {
+      "name": "rule-of-three-reply",
+      "category": "public-speaking",
+      "source": "./skills/public-speaking/rule-of-three-reply",
+      "description": "Craft high-engagement, non-spammy replies to social media posts using the Rule of Three, tailored to your goal (e.g., soft-plugging a product)."
     }
   ]
 }
