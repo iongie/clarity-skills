@@ -23,6 +23,13 @@ A curated collection of reusable [Agent Skills](https://agentskills.io) (`SKILL.
 | **rule-of-three** | Structure memorable speeches, presentations, and soundbites into triads (3 macro pillars & micro tricolons) for maximum comprehension, rhythm, and recall. | [`skills/public-speaking/rule-of-three`](skills/public-speaking/rule-of-three/SKILL.md) |
 | **rule-of-three-reply** | Craft high-engagement, non-spammy replies to someone else's social posts using the Rule of Three — asks your goal first (e.g., soft-plugging a product, authority, networking). | [`skills/public-speaking/rule-of-three-reply`](skills/public-speaking/rule-of-three-reply/SKILL.md) |
 
+### 3. Content Creation
+
+| Skill | Description | Path |
+| :--- | :--- | :--- |
+| **fb-variable-reward** | Design and audit high-retention Facebook creator content using **Variable Rewards of the Tribe & Hunt** across Feed, Reels, and Groups (with Anti-Engagement-Bait guardrails). | [`skills/content-creation/fb-variable-reward`](skills/content-creation/fb-variable-reward/SKILL.md) |
+| **threads-variable-reward** | Design and audit high-engagement Threads creator content (`<=500` chars, Multi-Post Threads, Quote-Posts) using **Variable Rewards of the Tribe & Hunt** in a natural conversational voice. | [`skills/content-creation/threads-variable-reward`](skills/content-creation/threads-variable-reward/SKILL.md) |
+
 ---
 
 ## Installation
@@ -69,7 +76,7 @@ git clone https://github.com/<username>/clarity-skills.git
 
 ## Repository Structure
 
-Skills are grouped by category under `skills/<category>/<skill-name>/` (`thinking/` and `public-speaking/`), and registered in `.claude-plugin/marketplace.json` and this `README.md`.
+Skills are grouped by category under `skills/<category>/<skill-name>/` (`thinking/`, `public-speaking/`, and `content-creation/`), and registered in `.claude-plugin/marketplace.json` and this `README.md`.
 
 ```text
 clarity-skills/
@@ -92,27 +99,38 @@ clarity-skills/
 │   │       └── references/
 │   │           ├── case-studies.md
 │   │           └── loop-mechanics.md
-│   └── public-speaking/
-│       ├── past-present-future/
+│   ├── public-speaking/
+│   │   ├── past-present-future/
+│   │   │   ├── SKILL.md
+│   │   │   └── references/
+│   │   │       ├── delivery-guide.md
+│   │   │       └── examples.md
+│   │   ├── prep-framework/
+│   │   │   ├── SKILL.md
+│   │   │   └── references/
+│   │   │       ├── delivery-guide.md
+│   │   │       └── examples.md
+│   │   ├── rule-of-three/
+│   │   │   ├── SKILL.md
+│   │   │   └── references/
+│   │   │       ├── delivery-guide.md
+│   │   │       └── examples.md
+│   │   └── rule-of-three-reply/
+│   │       ├── SKILL.md
+│   │       └── references/
+│   │           ├── examples.md
+│   │           └── reply-patterns.md
+│   └── content-creation/
+│       ├── fb-variable-reward/
 │       │   ├── SKILL.md
 │       │   └── references/
-│       │       ├── delivery-guide.md
-│       │       └── examples.md
-│       ├── prep-framework/
-│       │   ├── SKILL.md
-│       │   └── references/
-│       │       ├── delivery-guide.md
-│       │       └── examples.md
-│       ├── rule-of-three/
-│       │   ├── SKILL.md
-│       │   └── references/
-│       │       ├── delivery-guide.md
-│       │       └── examples.md
-│       └── rule-of-three-reply/
+│       │       ├── examples.md
+│       │       └── tribe-hunt-mechanics.md
+│       └── threads-variable-reward/
 │           ├── SKILL.md
 │           └── references/
 │               ├── examples.md
-│               └── reply-patterns.md
+│               └── threads-mechanics.md
 ├── LICENSE
 └── README.md
 ```

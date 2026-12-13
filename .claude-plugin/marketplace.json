@@ -49,6 +49,18 @@
       "category": "public-speaking",
       "source": "./skills/public-speaking/rule-of-three-reply",
       "description": "Craft high-engagement, non-spammy replies to social media posts using the Rule of Three, tailored to your goal (e.g., soft-plugging a product)."
+    },
+    {
+      "name": "fb-variable-reward",
+      "category": "content-creation",
+      "source": "./skills/content-creation/fb-variable-reward",
+      "description": "Design and audit high-retention Facebook creator content using Variable Rewards of the Tribe and Hunt across Feed, Reels, and Groups."
+    },
+    {
+      "name": "threads-variable-reward",
+      "category": "content-creation",
+      "source": "./skills/content-creation/threads-variable-reward",
+      "description": "Design and audit high-engagement Threads creator content (<=500 chars) using Variable Rewards of the Tribe and Hunt in a natural conversational voice."
     }
   ]
 }
