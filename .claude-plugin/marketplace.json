@@ -9,6 +9,12 @@
   },
   "plugins": [
     {
+      "name": "abt-framework",
+      "category": "public-speaking",
+      "source": "./skills/public-speaking/abt-framework",
+      "description": "Structure compelling stories, pitches, and updates using Randy Olson's ABT (And, But, Therefore) narrative framework."
+    },
+    {
       "name": "delta-4-framework",
       "category": "thinking",
       "source": "./skills/thinking/delta-4-framework",
@@ -61,6 +67,54 @@
       "category": "content-creation",
       "source": "./skills/content-creation/threads-variable-reward",
       "description": "Design and audit high-engagement Threads creator content (<=500 chars) using Variable Rewards of the Tribe and Hunt in a natural conversational voice."
+    },
+    {
+      "name": "pyramid-principle",
+      "category": "public-speaking",
+      "source": "./skills/public-speaking/pyramid-principle",
+      "description": "Structure executive presentations and memos using Barbara Minto's Pyramid Principle and SCQA (Situation, Complication, Question, Answer)."
+    },
+    {
+      "name": "star-method",
+      "category": "public-speaking",
+      "source": "./skills/public-speaking/star-method",
+      "description": "Structure behavioral interview answers, case studies, and promotion stories using the STAR Method (Situation, Task, Action, Result)."
+    },
+    {
+      "name": "monroe-motivated-sequence",
+      "category": "public-speaking",
+      "source": "./skills/public-speaking/monroe-motivated-sequence",
+      "description": "Structure persuasive speeches and pitches using Alan Monroe's Motivated Sequence (Attention, Need, Satisfaction, Visualization, Action)."
+    },
+    {
+      "name": "jobs-to-be-done",
+      "category": "thinking",
+      "source": "./skills/thinking/jobs-to-be-done",
+      "description": "Uncover why customers hire or fire a product using Jobs-to-be-Done (JTBD), Four Forces of Progress, and Job Stories."
+    },
+    {
+      "name": "first-principles",
+      "category": "thinking",
+      "source": "./skills/thinking/first-principles",
+      "description": "Deconstruct complex problems down to fundamental truths using First Principles Thinking and rebuild original solutions from scratch."
+    },
+    {
+      "name": "inversion-premortem",
+      "category": "thinking",
+      "source": "./skills/thinking/inversion-premortem",
+      "description": "Stress-test launches and decisions using Charlie Munger's Inversion and Gary Klein's Pre-Mortem to uncover failure modes before shipping."
+    },
+    {
+      "name": "pas-copywriting",
+      "category": "content-creation",
+      "source": "./skills/content-creation/pas-copywriting",
+      "description": "Write high-converting sales copy, landing pages, and social hooks using PAS (Problem, Agitate, Solution)."
+    },
+    {
+      "name": "hook-story-offer",
+      "category": "content-creation",
+      "source": "./skills/content-creation/hook-story-offer",
+      "description": "Script short-form videos and launch posts using Russell Brunson's Hook-Story-Offer framework."
     }
   ]
 }
